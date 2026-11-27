@@ -1551,6 +1551,18 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "",
+        "requirements": "",
+        "tiles": "4127,5599,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Archive Guardian"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "Neitiznot",
         "requirements": "",
         "tiles": "2319,3816,0;2314,3800,0;2316,3794,0;2316,3787,0;2320,3786,0;2323,3785,0;2326,3787,0;2329,3789,0;2335,3791,0;2339,3790,0;2349,3792,0;2360,3792,0;2362,3801,0;2352,3804,0;2338,3810,0;2345,3817,0;2320,3831,0;2333,3827,0;2356,3826,0;2357,3832,0;2361,3831,0;2323,3850,0;2327,3851,0;2329,3852,0;2324,3864,0;2329,3862,0;2335,3854,0;2337,3855,0;2342,3857,0;2345,3858,0;2345,3855,0;2347,3856,0;2348,3854,0;2344,3864,0;2345,3866,0;2353,3868,0;2363,3868,0"
@@ -6303,6 +6315,18 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "Prison of R\u00e6un",
+        "requirements": "",
+        "tiles": "2698,10486,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Chest (Prison of R\u00e6un)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "Rogues' Castle, ground floor",
         "requirements": "",
         "tiles": "3288,3932,0;3288,3931,0;3292,3930,0;3290,3927,0"
@@ -6383,7 +6407,7 @@
         "isMembers": true,
         "location": "At Lumbridge Castle inside the room with the spinning wheel",
         "requirements": "",
-        "tiles": "3211,3212,1"
+        "tiles": "3209,3217,1"
       }
     ],
     "requiredItem": "",
@@ -8704,6 +8728,18 @@
     ],
     "requiredItem": "",
     "source": "Crate (Crash Site)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "Digsite Dungeon",
+        "requirements": "",
+        "tiles": "3414,9819,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Crate (Desert Treasure II, digsite)"
   },
   {
     "locations": [
