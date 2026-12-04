@@ -6147,6 +6147,18 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "Prison of R\u00e6un",
+        "requirements": "",
+        "tiles": "2698,10486,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Chest (Ghostly sail fabric)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "Western section of Glarial's Tomb",
         "requirements": "",
         "tiles": "2530,9844,0"
@@ -6317,7 +6329,7 @@
         "isMembers": true,
         "location": "Prison of R\u00e6un",
         "requirements": "",
-        "tiles": "2698,10486,0"
+        "tiles": "2682,10503,0"
       }
     ],
     "requiredItem": "",
@@ -6400,6 +6412,18 @@
     ],
     "requiredItem": "",
     "source": "Chest (The Fractured Archive)#Unique"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "The Graveyard",
+        "requirements": "",
+        "tiles": "2766,3970,0;2787,4006,0;2782,4020,0;2769,3998,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Chest (The Graveyard)"
   },
   {
     "locations": [
@@ -8397,13 +8421,13 @@
     "locations": [
       {
         "isMembers": true,
-        "location": "Corporeal Beast's Lair (east of the Graveyard of Shadows or games necklace teleport)",
+        "location": "Corporeal Beast's Lair",
         "requirements": "",
         "tiles": "2993,4254,2"
       },
       {
         "isMembers": true,
-        "location": "Corporeal Beast's Lair (Ironman only)",
+        "location": "Corporeal Beast's Lair (ironman only)",
         "requirements": "",
         "tiles": "2993,4382,2"
       }
@@ -22365,7 +22389,7 @@
     "locations": [
       {
         "isMembers": true,
-        "location": "Magic axe hut (23 Thieving and lockpick required)",
+        "location": "Magic axe hut (32 Thieving and lockpick required)",
         "requirements": "",
         "tiles": "3187,3959,0;3188,3961,0;3189,3960,0;3190,3959,0;3191,3959,0;3191,3961,0;3192,3960,0;3193,3958,0;3194,3960,0"
       },
@@ -31995,6 +32019,18 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "The Graveyard",
+        "requirements": "",
+        "tiles": "2750,3985,0;2813,3984,0;2810,4027,0;2764,3985,0;2768,3977,0;2771,4016,0;2763,3990,0;2819,3989,0;2790,3933,0;2766,4013,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Skeleton (The Graveyard, scenery)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "Theatre of Blood",
         "requirements": "",
         "tiles": "3171,4397,1"
@@ -39981,7 +40017,7 @@
       },
       {
         "isMembers": true,
-        "location": "Magic Guild's dungeon (Magic only)",
+        "location": "Magic Guild's dungeon (Magic or Ranged only)",
         "requirements": "",
         "tiles": "2583,9493,0;2584,9491,0;2587,9492,0;2590,9491,0;2590,9493,0;2591,9492,0;2593,9491,0;2593,9492,0"
       },
