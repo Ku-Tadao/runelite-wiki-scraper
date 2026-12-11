@@ -1317,7 +1317,7 @@
     "locations": [
       {
         "isMembers": false,
-        "location": "Upstairs in the house north of Hetty in Rimmington",
+        "location": "Rimmington",
         "requirements": "",
         "tiles": "2967,3213,1"
       }
@@ -3279,9 +3279,9 @@
     "locations": [
       {
         "isMembers": true,
-        "location": "Chasm of Fire (Bottom Level)",
+        "location": "Chasm of Fire",
         "requirements": "",
-        "tiles": "1484,10071,0;1487,10077,0;1488,10091,0;1492,10087,0;1493,10066,0;1494,10093,0;1500,10067,0;1504,10091,0;1505,10065,0;1505,10086,0;1510,10061,0;1511,10068,0;1511,10078,0;1511,10089,0;1516,10074,0;1517,10082,0"
+        "tiles": "1428,10087,0;1447,10089,0;1447,10078,0;1420,10071,0;1429,10066,0;1440,10091,0;1430,10093,0;1423,10077,0;1424,10091,0;1436,10067,0;1441,10086,0"
       }
     ],
     "requiredItem": "",
@@ -3309,9 +3309,9 @@
       },
       {
         "isMembers": true,
-        "location": "Chasm of Fire (Bottom Level)",
+        "location": "Chasm of Fire",
         "requirements": "",
-        "tiles": "1484,10071,0;1487,10077,0;1488,10091,0;1492,10087,0;1493,10066,0;1494,10093,0;1500,10067,0;1504,10091,0;1505,10065,0;1505,10086,0;1510,10061,0;1511,10068,0;1511,10078,0;1511,10089,0;1516,10074,0;1517,10082,0"
+        "tiles": "1428,10087,0;1447,10089,0;1447,10078,0;1420,10071,0;1429,10066,0;1440,10091,0;1430,10093,0;1423,10077,0;1424,10091,0;1436,10067,0;1441,10086,0"
       },
       {
         "isMembers": true,
@@ -4024,6 +4024,18 @@
     ],
     "requiredItem": "",
     "source": "Bookshelf (Hunter Guild)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "Moonrise Brewery and Winery",
+        "requirements": "",
+        "tiles": "1362,2922,1"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Bookshelf (Moonrise Brewery and Winery)"
   },
   {
     "locations": [
@@ -4852,6 +4864,18 @@
     ],
     "requiredItem": "",
     "source": "Bush (Hunter)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "",
+        "requirements": "",
+        "tiles": "1380,9684,0;1380,9676,0;1391,9703,0;1391,9711,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Bush (Neypotzli, scenery)"
   },
   {
     "locations": [
@@ -11247,6 +11271,30 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "Ghorrock Prison - Asylum",
+        "requirements": "",
+        "tiles": "3039,6454,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Duke Sucellus#Awakened"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "Ghorrock Prison - Asylum",
+        "requirements": "",
+        "tiles": "3039,6454,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Duke Sucellus#Normal"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "Goblin Cave",
         "requirements": "",
         "tiles": "2580,9804,0;2585,9801,0;2588,9806,0;2594,9803,0;2601,9801,0"
@@ -12170,30 +12218,6 @@
         "tiles": "2645,3367,0;2652,3351,0"
       },
       {
-        "isMembers": false,
-        "location": "South Varrock farm",
-        "requirements": "",
-        "tiles": "3181,3293,0;3162,3338,0;3165,3324,0;3227,3290,0;3199,3289,0;3192,3330,0"
-      },
-      {
-        "isMembers": false,
-        "location": "Groats' farm",
-        "requirements": "",
-        "tiles": "3262,3325,0"
-      },
-      {
-        "isMembers": false,
-        "location": "North-west of Lumbridge",
-        "requirements": "",
-        "tiles": "3154,3293,0"
-      },
-      {
-        "isMembers": false,
-        "location": "North of Lumbridge East Farm",
-        "requirements": "",
-        "tiles": "3233,3308,0"
-      },
-      {
         "isMembers": true,
         "location": "South of Watson's house",
         "requirements": "",
@@ -12201,7 +12225,7 @@
       }
     ],
     "requiredItem": "",
-    "source": "Farmer#Members"
+    "source": "Farmer#Members-only"
   },
   {
     "locations": [
@@ -13095,7 +13119,319 @@
       }
     ],
     "requiredItem": "",
+    "source": "Fishing spot (big net, harpoon)#Big net (Varlamore)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "Gwenith",
+        "requirements": "",
+        "tiles": "2226,3430,0;2234,3442,0;2235,3433,0;2228,3428,0"
+      },
+      {
+        "isMembers": true,
+        "location": "West of Land's End",
+        "requirements": "",
+        "tiles": "1485,3433,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Prifddinas Coast",
+        "requirements": "",
+        "tiles": "2166,3347,0;2165,3373,0;2165,3286,0;2165,3266,0;2165,3268,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Ape Atoll",
+        "requirements": "",
+        "tiles": "2780,2741,0;2694,2706,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Burgh de Rott",
+        "requirements": "",
+        "tiles": "3471,3199,0;3472,3196,0;3474,3193,0;3476,3191,0;3479,3189,0;3482,3186,0;3484,3185,0;3486,3184,0;3489,3184,0;3490,3183,0;3492,3181,0;3494,3178,0;3527,3169,0;3529,3165,0;3530,3165,0;3531,3169,0;3534,3175,0;3536,3177,0;3538,3179,0;3540,3178,0;3543,3180,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Catherby",
+        "requirements": "",
+        "tiles": "2846,3429,0;2855,3423,0;2859,3426,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Around the Farming Guild",
+        "requirements": "",
+        "tiles": "1209,3688,0;1210,3685,0;1221,3714,0;1199,3737,0;1209,3753,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Fishing Guild",
+        "requirements": "",
+        "tiles": "2601,3422,0;2602,3412,0;2602,3415,0;2605,3420,0;2605,3424,0;2605,3425,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Hosidius",
+        "requirements": "",
+        "tiles": "1829,3610,0;1830,3618,0;1676,3489,0;1678,3492,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Jatizso",
+        "requirements": "",
+        "tiles": "2403,3778,0;2409,3780,0;2409,3783,0;2419,3783,0;2422,3789,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Rellekka",
+        "requirements": "",
+        "tiles": "2642,3708,0;2645,3708,0;2648,3708,0;2648,3711,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Isle of Souls",
+        "requirements": "",
+        "tiles": "2280,2837,0;2288,2847,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Stonecutter Outpost",
+        "requirements": "",
+        "tiles": "1771,2966,0;1773,2974,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Sunset Coast",
+        "requirements": "",
+        "tiles": "1571,2958,0;1575,2953,0;1567,2950,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shipwreck Cove",
+        "requirements": "",
+        "tiles": "1594,3296,0;1588,3300,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Tal Teklan",
+        "requirements": "",
+        "tiles": "1219,3149,0;1219,3147,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Dognose Island",
+        "requirements": "",
+        "tiles": "3051,2632,0;3053,2632,0;3057,2633,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Drumstick Isle",
+        "requirements": "",
+        "tiles": "2159,3540,0;2159,3538,0;2158,3546,0;2158,3547,0;2159,3541,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Laguna Aurorae",
+        "requirements": "",
+        "tiles": "1200,2792,0;1201,2792,0;1202,2792,0;1203,2792,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Anglers' Retreat",
+        "requirements": "",
+        "tiles": "2472,2694,0;2474,2695,0;2475,2695,0;2476,2695,0;2477,2695,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Chinchompa Island",
+        "requirements": "",
+        "tiles": "1888,3440,0;1889,3437,0;1891,3434,0;1891,3433,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Shimmering Atoll",
+        "requirements": "",
+        "tiles": "1595,2787,0;1595,2785,0;1594,2781,0;1594,2780,0;1587,2777,0;1587,2776,0;1587,2774,0"
+      },
+      {
+        "isMembers": true,
+        "location": "The Great Conch",
+        "requirements": "",
+        "tiles": "3258,2497,0;3258,2495,0;3258,2492,0;3259,2488,0;3259,2485,0;3260,2481,0;3260,2479,0;3260,2476,0"
+      },
+      {
+        "isMembers": true,
+        "location": "The Summer Shore",
+        "requirements": "",
+        "tiles": "3198,2373,0;3191,2376,0;3187,2378,0;3180,2381,0;3175,2383,0;3166,2387,0;3162,2387,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Wyrmscraig",
+        "requirements": "",
+        "tiles": "2572,2219,0;2576,2219,0"
+      }
+    ],
+    "requiredItem": "",
     "source": "Fishing spot (big net, harpoon)#Harpoon"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "Gwenith",
+        "requirements": "",
+        "tiles": "2226,3430,0;2234,3442,0;2235,3433,0;2228,3428,0"
+      },
+      {
+        "isMembers": true,
+        "location": "West of Land's End",
+        "requirements": "",
+        "tiles": "1485,3433,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Prifddinas Coast",
+        "requirements": "",
+        "tiles": "2166,3347,0;2165,3373,0;2165,3286,0;2165,3266,0;2165,3268,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Ape Atoll",
+        "requirements": "",
+        "tiles": "2780,2741,0;2694,2706,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Burgh de Rott",
+        "requirements": "",
+        "tiles": "3471,3199,0;3472,3196,0;3474,3193,0;3476,3191,0;3479,3189,0;3482,3186,0;3484,3185,0;3486,3184,0;3489,3184,0;3490,3183,0;3492,3181,0;3494,3178,0;3527,3169,0;3529,3165,0;3530,3165,0;3531,3169,0;3534,3175,0;3536,3177,0;3538,3179,0;3540,3178,0;3543,3180,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Catherby",
+        "requirements": "",
+        "tiles": "2846,3429,0;2855,3423,0;2859,3426,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Around the Farming Guild",
+        "requirements": "",
+        "tiles": "1209,3688,0;1210,3685,0;1221,3714,0;1199,3737,0;1209,3753,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Fishing Guild",
+        "requirements": "",
+        "tiles": "2601,3422,0;2602,3412,0;2602,3415,0;2605,3420,0;2605,3424,0;2605,3425,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Hosidius",
+        "requirements": "",
+        "tiles": "1829,3610,0;1830,3618,0;1676,3489,0;1678,3492,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Jatizso",
+        "requirements": "",
+        "tiles": "2403,3778,0;2409,3780,0;2409,3783,0;2419,3783,0;2422,3789,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Rellekka",
+        "requirements": "",
+        "tiles": "2642,3708,0;2645,3708,0;2648,3708,0;2648,3711,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Isle of Souls",
+        "requirements": "",
+        "tiles": "2280,2837,0;2288,2847,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Stonecutter Outpost",
+        "requirements": "",
+        "tiles": "1771,2966,0;1773,2974,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Sunset Coast",
+        "requirements": "",
+        "tiles": "1571,2958,0;1575,2953,0;1567,2950,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shipwreck Cove",
+        "requirements": "",
+        "tiles": "1594,3296,0;1588,3300,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Tal Teklan",
+        "requirements": "",
+        "tiles": "1219,3149,0;1219,3147,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Dognose Island",
+        "requirements": "",
+        "tiles": "3051,2632,0;3053,2632,0;3057,2633,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Drumstick Isle",
+        "requirements": "",
+        "tiles": "2159,3540,0;2159,3538,0;2158,3546,0;2158,3547,0;2159,3541,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Laguna Aurorae",
+        "requirements": "",
+        "tiles": "1200,2792,0;1201,2792,0;1202,2792,0;1203,2792,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Anglers' Retreat",
+        "requirements": "",
+        "tiles": "2472,2694,0;2474,2695,0;2475,2695,0;2476,2695,0;2477,2695,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Chinchompa Island",
+        "requirements": "",
+        "tiles": "1888,3440,0;1889,3437,0;1891,3434,0;1891,3433,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Shimmering Atoll",
+        "requirements": "",
+        "tiles": "1595,2787,0;1595,2785,0;1594,2781,0;1594,2780,0;1587,2777,0;1587,2776,0;1587,2774,0"
+      },
+      {
+        "isMembers": true,
+        "location": "The Great Conch",
+        "requirements": "",
+        "tiles": "3258,2497,0;3258,2495,0;3258,2492,0;3259,2488,0;3259,2485,0;3260,2481,0;3260,2479,0;3260,2476,0"
+      },
+      {
+        "isMembers": true,
+        "location": "The Summer Shore",
+        "requirements": "",
+        "tiles": "3198,2373,0;3191,2376,0;3187,2378,0;3180,2381,0;3175,2383,0;3166,2387,0;3162,2387,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Wyrmscraig",
+        "requirements": "",
+        "tiles": "2572,2219,0;2576,2219,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Fishing spot (big net, harpoon)#Harpoon (Varlamore)"
   },
   {
     "locations": [
@@ -13407,7 +13743,319 @@
       }
     ],
     "requiredItem": "",
+    "source": "Fishing spot (cage, harpoon)#Cage (Varlamore)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": false,
+        "location": "Musa Point",
+        "requirements": "",
+        "tiles": "2923,3180,0;2925,3181,0;2926,3179,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Wilderness East Coast (Only on Free-to-play worlds)",
+        "requirements": "",
+        "tiles": "3347,3814,0;3364,3800,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Corsair Cove Resource Area",
+        "requirements": "",
+        "tiles": "2453,2891,0;2456,2893,0;2458,2890,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Gwenith",
+        "requirements": "",
+        "tiles": "2233,3424,0;2234,3441,0;2225,3428,0;2228,3429,0"
+      },
+      {
+        "isMembers": true,
+        "location": "West of Land's End",
+        "requirements": "",
+        "tiles": "1493,3442,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Port Piscarilius",
+        "requirements": "",
+        "tiles": "1747,3802,0;1748,3802,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Prifddinas Coast",
+        "requirements": "",
+        "tiles": "2163,3365,0;2165,3374,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Fishing Guild",
+        "requirements": "",
+        "tiles": "2599,3419,0;2602,3426,0;2603,3419,0;2604,3417,0;2604,3426,0;2606,3416,0;2607,3410,0;2608,3416,0;2612,3411,0;2612,3414,0;2612,3415,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Hosidius",
+        "requirements": "",
+        "tiles": "1841,3627,0;1842,3619,0;1668,3475,0;1672,3469,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Jatizso",
+        "requirements": "",
+        "tiles": "2401,3781,0;2414,3780,0;2414,3783,0;2419,3789,0;2424,3782,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Miscellania",
+        "requirements": "",
+        "tiles": "2572,3860,0;2577,3854,0;2582,3851,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Rellekka",
+        "requirements": "",
+        "tiles": "2639,3694,0;2642,3693,0;2642,3696,0;2642,3699,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Catherby",
+        "requirements": "",
+        "tiles": "2844,3429,0;2853,3423,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of Ruins of Unkah",
+        "requirements": "",
+        "tiles": "3142,2802,0;3140,2796,0;3140,2795,0;3140,2797,0;3142,2805,0;3142,2806,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Isle of Souls",
+        "requirements": "",
+        "tiles": "2278,2976,0;2286,2974,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Mistrock",
+        "requirements": "",
+        "tiles": "1370,2843,0;1378,2841,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Sunset Coast",
+        "requirements": "",
+        "tiles": "1577,2962,0;1587,2956,0;1585,2951,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Shimmering Atoll",
+        "requirements": "",
+        "tiles": "1542,2814,0;1548,2813,0;1550,2813,0;1551,2813,0;1549,2807,0;1551,2807,0;1557,2805,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Lledrith Island",
+        "requirements": "",
+        "tiles": "2075,3185,0;2075,3187,0;2075,3188,0;2081,3195,0;2084,3196,0;2089,3196,0;2090,3196,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Drumstick Isle",
+        "requirements": "",
+        "tiles": "2131,3542,0;2139,3536,0;2140,3536,0;2135,3537,0;2130,3546,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Anglers' Retreat",
+        "requirements": "",
+        "tiles": "2464,2712,0;2464,2713,0;2465,2701,0;2465,2702,0;2465,2703,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Vatrachos Island",
+        "requirements": "",
+        "tiles": "1893,2970,0;1897,2971,0;1901,2976,0;1901,2977,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of The Great Conch",
+        "requirements": "",
+        "tiles": "3265,2427,0;3268,2423,0;3267,2420,0;3267,2418,0;3268,2415,0;3269,2412,0;3270,2410,0;3270,2408,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of The Great Conch",
+        "requirements": "",
+        "tiles": "3153,2538,0;3156,2537,0;3159,2538,0;3161,2538,0;3163,2539,0;3167,2540,0;3170,2541,0;3172,2542,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Wyrmscraig",
+        "requirements": "",
+        "tiles": "2573,2219,0;2577,2219,0"
+      }
+    ],
+    "requiredItem": "",
     "source": "Fishing spot (cage, harpoon)#Harpoon"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": false,
+        "location": "Musa Point",
+        "requirements": "",
+        "tiles": "2923,3180,0;2925,3181,0;2926,3179,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Wilderness East Coast (Only on Free-to-play worlds)",
+        "requirements": "",
+        "tiles": "3347,3814,0;3364,3800,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Corsair Cove Resource Area",
+        "requirements": "",
+        "tiles": "2453,2891,0;2456,2893,0;2458,2890,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Gwenith",
+        "requirements": "",
+        "tiles": "2233,3424,0;2234,3441,0;2225,3428,0;2228,3429,0"
+      },
+      {
+        "isMembers": true,
+        "location": "West of Land's End",
+        "requirements": "",
+        "tiles": "1493,3442,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Port Piscarilius",
+        "requirements": "",
+        "tiles": "1747,3802,0;1748,3802,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Prifddinas Coast",
+        "requirements": "",
+        "tiles": "2163,3365,0;2165,3374,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Fishing Guild",
+        "requirements": "",
+        "tiles": "2599,3419,0;2602,3426,0;2603,3419,0;2604,3417,0;2604,3426,0;2606,3416,0;2607,3410,0;2608,3416,0;2612,3411,0;2612,3414,0;2612,3415,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Hosidius",
+        "requirements": "",
+        "tiles": "1841,3627,0;1842,3619,0;1668,3475,0;1672,3469,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Jatizso",
+        "requirements": "",
+        "tiles": "2401,3781,0;2414,3780,0;2414,3783,0;2419,3789,0;2424,3782,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Miscellania",
+        "requirements": "",
+        "tiles": "2572,3860,0;2577,3854,0;2582,3851,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Rellekka",
+        "requirements": "",
+        "tiles": "2639,3694,0;2642,3693,0;2642,3696,0;2642,3699,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Catherby",
+        "requirements": "",
+        "tiles": "2844,3429,0;2853,3423,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of Ruins of Unkah",
+        "requirements": "",
+        "tiles": "3142,2802,0;3140,2796,0;3140,2795,0;3140,2797,0;3142,2805,0;3142,2806,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Isle of Souls",
+        "requirements": "",
+        "tiles": "2278,2976,0;2286,2974,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Mistrock",
+        "requirements": "",
+        "tiles": "1370,2843,0;1378,2841,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Sunset Coast",
+        "requirements": "",
+        "tiles": "1577,2962,0;1587,2956,0;1585,2951,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Shimmering Atoll",
+        "requirements": "",
+        "tiles": "1542,2814,0;1548,2813,0;1550,2813,0;1551,2813,0;1549,2807,0;1551,2807,0;1557,2805,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Lledrith Island",
+        "requirements": "",
+        "tiles": "2075,3185,0;2075,3187,0;2075,3188,0;2081,3195,0;2084,3196,0;2089,3196,0;2090,3196,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Drumstick Isle",
+        "requirements": "",
+        "tiles": "2131,3542,0;2139,3536,0;2140,3536,0;2135,3537,0;2130,3546,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Anglers' Retreat",
+        "requirements": "",
+        "tiles": "2464,2712,0;2464,2713,0;2465,2701,0;2465,2702,0;2465,2703,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Vatrachos Island",
+        "requirements": "",
+        "tiles": "1893,2970,0;1897,2971,0;1901,2976,0;1901,2977,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of The Great Conch",
+        "requirements": "",
+        "tiles": "3265,2427,0;3268,2423,0;3267,2420,0;3267,2418,0;3268,2415,0;3269,2412,0;3270,2410,0;3270,2408,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of The Great Conch",
+        "requirements": "",
+        "tiles": "3153,2538,0;3156,2537,0;3159,2538,0;3161,2538,0;3163,2539,0;3167,2540,0;3170,2541,0;3172,2542,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Wyrmscraig",
+        "requirements": "",
+        "tiles": "2573,2219,0;2577,2219,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Fishing spot (cage, harpoon)#Harpoon (Varlamore)"
   },
   {
     "locations": [
@@ -13778,6 +14426,24 @@
   {
     "locations": [
       {
+        "isMembers": true,
+        "location": "Aldarin",
+        "requirements": "",
+        "tiles": "1313,2962,0;1313,2959,0;1375,2986,0;1382,2987,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Kastori",
+        "requirements": "",
+        "tiles": "1324,3011,0;1336,3010,0;1341,3009,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Fishing spot (small net, bait)#Bait (Varlamore)"
+  },
+  {
+    "locations": [
+      {
         "isMembers": false,
         "location": "Al Kharid",
         "requirements": "",
@@ -13916,120 +14582,6 @@
   {
     "locations": [
       {
-        "isMembers": false,
-        "location": "Al Kharid",
-        "requirements": "",
-        "tiles": "3267,3148,0;3275,3140,0"
-      },
-      {
-        "isMembers": false,
-        "location": "Draynor Village",
-        "requirements": "",
-        "tiles": "3086,3227,0;3085,3230,0"
-      },
-      {
-        "isMembers": false,
-        "location": "Lumbridge Swamp",
-        "requirements": "",
-        "tiles": "3246,3155,0;3240,3147,0;3240,3146,0;3244,3150,0;3245,3152,0"
-      },
-      {
-        "isMembers": false,
-        "location": "Musa Point",
-        "requirements": "",
-        "tiles": "2924,3181,0;2926,3180,0;2923,3179,0"
-      },
-      {
-        "isMembers": false,
-        "location": "West of Port Sarim",
-        "requirements": "",
-        "tiles": "2996,3158,0;2986,3176,0"
-      },
-      {
-        "isMembers": false,
-        "location": "Wilderness Bandit Camp",
-        "requirements": "",
-        "tiles": "3050,3704,0"
-      },
-      {
-        "isMembers": true,
-        "location": "West of Land's End",
-        "requirements": "",
-        "tiles": "1485,3431,0;1485,3432,0;1494,3443,0"
-      },
-      {
-        "isMembers": true,
-        "location": "Port Piscarilius",
-        "requirements": "",
-        "tiles": "1761,3796,0;1764,3796,0;1765,3796,0"
-      },
-      {
-        "isMembers": true,
-        "location": "Barbarian Outpost",
-        "requirements": "",
-        "tiles": "2498,3547,0;2511,3562,0;2516,3575,0"
-      },
-      {
-        "isMembers": true,
-        "location": "Catherby",
-        "requirements": "",
-        "tiles": "2838,3431,0;2836,3431,0"
-      },
-      {
-        "isMembers": true,
-        "location": "Entrana",
-        "requirements": "",
-        "tiles": "2875,3342,0;2876,3331,0;2877,3331,0;2877,3342,0"
-      },
-      {
-        "isMembers": true,
-        "location": "Southern Feldip Hills",
-        "requirements": "",
-        "tiles": "2515,2838,0;2509,2838,0"
-      },
-      {
-        "isMembers": true,
-        "location": "Fishing Platform",
-        "requirements": "",
-        "tiles": "2790,3273,0;2789,3273,0;2794,3283,0;2795,3279,0"
-      },
-      {
-        "isMembers": true,
-        "location": "Hosidius",
-        "requirements": "",
-        "tiles": "1827,3605,0;1819,3603,0;1828,3614,0;1840,3595,0;1674,3469,0;1675,3469,0"
-      },
-      {
-        "isMembers": true,
-        "location": "East of Land's End",
-        "requirements": "",
-        "tiles": "1536,3414,0;1542,3417,0"
-      },
-      {
-        "isMembers": true,
-        "location": "Rellekka",
-        "requirements": "",
-        "tiles": "2633,3687,0;2633,3690,0;2633,3693,0"
-      },
-      {
-        "isMembers": true,
-        "location": "Isle of Souls",
-        "requirements": "",
-        "tiles": "2161,2782,0;2162,2782,0;2164,2782,0;2166,2781,0"
-      },
-      {
-        "isMembers": true,
-        "location": "East of Stonecutter Outpost",
-        "requirements": "",
-        "tiles": "1776,2984,0;1774,2989,0"
-      },
-      {
-        "isMembers": true,
-        "location": "Shipwreck Cove",
-        "requirements": "",
-        "tiles": "1565,3327,0;1570,3325,0"
-      },
-      {
         "isMembers": true,
         "location": "Aldarin",
         "requirements": "",
@@ -14040,16 +14592,10 @@
         "location": "Kastori",
         "requirements": "",
         "tiles": "1324,3011,0;1336,3010,0;1341,3009,0"
-      },
-      {
-        "isMembers": true,
-        "location": "The Pandemonium",
-        "requirements": "",
-        "tiles": "3033,2999,0;3032,2995,0;3032,2994,0"
       }
     ],
     "requiredItem": "",
-    "source": "Fishing spot (small net, bait)#Varlamore"
+    "source": "Fishing spot (small net, bait)#Small net (Varlamore)"
   },
   {
     "locations": [
@@ -18735,7 +19281,7 @@
     "locations": [
       {
         "isMembers": false,
-        "location": "Upstairs in the house north of Hetty in Rimmington",
+        "location": "Rimmington",
         "requirements": "",
         "tiles": "2967,3210,1"
       }
@@ -22569,6 +23115,42 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "Prifddinas",
+        "requirements": "",
+        "tiles": "3227,6095,0;3227,6103,0;3235,6095,0;3235,6103,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Magic tree#Prifddinas"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "North-west shore of Aldarin",
+        "requirements": "",
+        "tiles": "1320,2971,0;1323,2974,0;1327,2974,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East Auburn Valley",
+        "requirements": "",
+        "tiles": "1449,3323,0;1452,3320,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of Nemus Retreat",
+        "requirements": "",
+        "tiles": "1388,3281,0;1390,3279,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Magic tree#Varlamore"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "Chasm of Tears",
         "requirements": "",
         "tiles": "3221,9499,2;3215,9498,2;3219,9498,2;3221,9498,2;3236,9498,2;3217,9496,2;3233,9496,2;3227,9495,2;3226,9494,2;3216,9493,2;3229,9493,2;3217,9492,2;3214,9491,2;3216,9491,2;3218,9491,2;3223,9491,2;3225,9491,2;3215,9490,2;3216,9490,2;3217,9490,2;3222,9490,2;3223,9490,2;3224,9490,2;3226,9490,2;3215,9489,2;3216,9489,2;3224,9489,2;3225,9489,2;3215,9497,2;3221,9497,2;3229,9497,2;3228,9496,2;3216,9495,2;3215,9492,2;3216,9492,2;3217,9491,2;3214,9498,2;3220,9498,2;3234,9498,2;3235,9498,2;3233,9497,2;3234,9497,2;3218,9496,2;3227,9496,2;3225,9495,2;3226,9495,2;3229,9495,2;3216,9494,2;3228,9494,2;3229,9494,2;3228,9492,2;3215,9491,2;3218,9490,2;3219,9490,2;3225,9490,2;3222,9489,2;3226,9488,2"
@@ -22761,6 +23343,90 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "North of the Farming Guild",
+        "requirements": "",
+        "tiles": "1235,3772,0;1239,3769,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Etceteria (no logs)",
+        "requirements": "quest:Royal Trouble\nnote:Mahogany trees can only be chopped in Etceteria with Queen Sigrid's approval upon completion of Royal Trouble and '''do not''' reward logs.",
+        "tiles": "2598,3894,0;2607,3895,0;2613,3890,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Ape Atoll",
+        "requirements": "",
+        "tiles": "2717,2709,0;2727,2735,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Hardwood Grove",
+        "requirements": "note:Players must pay 100 trading sticks to Murcaily in order to enter. Free entry if the Elite Karamja Diary is completed.",
+        "tiles": "2819,3079,0;2819,3087,0;2821,3083,0;2823,3079,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Eastern Kharazi Jungle",
+        "requirements": "",
+        "tiles": "2946,2905,0;2946,2910,0;2951,2922,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Islands north of Mos Le'Harmless",
+        "requirements": "",
+        "tiles": "3811,3063,0;3825,3055,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Prifddinas",
+        "requirements": "",
+        "tiles": "3301,6128,0;3301,6132,0;3304,6127,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Uzer Oasis",
+        "requirements": "",
+        "tiles": "3509,3015,0;3511,3017,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Isle of Souls",
+        "requirements": "",
+        "tiles": "2191,2994,0;2207,2990,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Tlati Rainforest",
+        "requirements": "skill:Agility:43\nnote:Level 43 Agility required to access",
+        "tiles": "1256,3005,0;1257,2999,0;1263,2998,0;1267,3001,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-east of Tal Teklan",
+        "requirements": "",
+        "tiles": "1249,3076,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East side of The Great Conch",
+        "requirements": "started:Troubled Tortugans\nnote:Partial completion of Troubled Tortugans is required to access The Great Conch.",
+        "tiles": "3248,2396,0;3244,2400,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shimmering Atoll",
+        "requirements": "",
+        "tiles": "1586,2789,0;1589,2785,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Mahogany tree#Varlamore"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "South-east of Ferox Enclave",
         "requirements": "",
         "tiles": "3159,3593,0;3161,3598,0;3163,3587,0;3168,3598,0;3169,3588,0;3171,3594,0;3173,3590,0;3173,3599,0"
@@ -22791,7 +23457,7 @@
       },
       {
         "isMembers": false,
-        "location": "Musa Point",
+        "location": "West of Musa Point",
         "requirements": "",
         "tiles": "2889,3173,0"
       },
@@ -22905,7 +23571,7 @@
       },
       {
         "isMembers": false,
-        "location": "Karamja docks (Next to the banana plantation)",
+        "location": "Musa Point",
         "requirements": "",
         "tiles": "2941,3145,0"
       },
@@ -23152,6 +23818,108 @@
     ],
     "requiredItem": "",
     "source": "Maple tree"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": false,
+        "location": "Corsair Cove Resource Area",
+        "requirements": "",
+        "tiles": "2477,2895,0;2479,2899,0;2481,2895,0;2483,2898,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Around the Farming Guild",
+        "requirements": "",
+        "tiles": "1228,3707,0;1230,3704,0;1232,3708,0;1233,3702,0;1235,3705,0;1289,3754,0;1291,3751,0;1291,3758,0;1293,3755,0;1296,3753,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Outside the Shayzien Encampment",
+        "requirements": "",
+        "tiles": "1559,3639,0;1560,3634,0;1560,3641,0;1561,3632,0;1562,3639,0;1563,3633,0;1565,3637,0;1566,3639,0;1568,3638,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Woodcutting Guild",
+        "requirements": "",
+        "tiles": "1609,3493,0;1611,3489,0;1612,3496,0;1614,3492,0;1617,3490,0;1617,3496,0;1619,3493,0;1622,3495,0;1625,3494,0;1635,3492,0;1638,3491,0;1643,3489,0;1647,3491,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Watson's house in Hosidius",
+        "requirements": "",
+        "tiles": "1635,3588,0;1636,3591,0;1638,3587,0;1638,3594,0;1641,3588,0;1641,3592,0;1649,3588,0;1649,3593,0;1652,3591,0;1653,3587,0;1655,3594,0;1656,3589,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-east of the Forthos Ruin",
+        "requirements": "",
+        "tiles": "1686,3549,0;1689,3552,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Miscellania (''provides no logs'')",
+        "requirements": "",
+        "tiles": "2541,3869,0;2542,3872,0;2543,3863,0;2543,3867,0;2545,3865,0;2546,3869,0;2547,3872,0;2550,3864,0;2550,3867,0;2551,3874,0;2554,3866,0;2554,3869,0;2555,3861,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Seers' Village",
+        "requirements": "",
+        "tiles": "2720,3475,0;2721,3465,0;2721,3501,0;2727,3501,0;2729,3481,0;2730,3501,0;2732,3499,0;2749,3465,0;2749,3467,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Woods west of Sinclair Mansion",
+        "requirements": "",
+        "tiles": "2650,3517,0;2653,3519,0;2656,3517,0;2651,3529,0;2654,3532,0;2655,3521,0;2656,3527,0;2657,3531,0;2658,3534,0;2662,3535,0;2664,3532,0;2664,3534,0;2669,3554,0;2671,3544,0;2671,3554,0;2672,3540,0;2674,3535,0;2674,3538,0;2675,3558,0;2676,3533,0;2676,3550,0;2677,3535,0;2677,3552,0;2678,3541,0;2679,3525,0;2681,3529,0;2683,3521,0;2683,3541,0;2683,3561,0;2684,3526,0;2684,3537,0;2684,3548,0;2685,3554,0;2685,3566,0;2688,3556,0;2688,3563,0;2692,3551,0;2692,3559,0;2696,3555,0;2699,3549,0;2708,3565,0;2710,3561,0;2710,3570,0;2711,3566,0;2712,3578,0;2715,3550,0;2715,3554,0;2715,3581,0;2716,3563,0;2717,3556,0;2720,3547,0;2722,3561,0;2722,3563,0;2723,3565,0;2723,3572,0;2724,3552,0;2724,3558,0;2724,3569,0;2726,3562,0;2726,3566,0;2690,3595,0;2692,3588,0;2699,3589,0;2705,3586,0;2708,3591,0;2714,3587,0;2722,3589,0;2726,3585,0;2733,3586,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Gwenith",
+        "requirements": "",
+        "tiles": "2207,3426,0;2209,3428,0;2211,3424,0;2211,3429,0;2213,3428,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Isle of Souls",
+        "requirements": "",
+        "tiles": "2245,2798,0;2246,2805,0;2247,2800,0;2248,2795,0;2250,2809,0;2251,2804,0;2252,2800,0;2255,2810,0;2256,2802,0;2256,2806,0;2260,2810,0;2255,2821,0;2257,2817,0;2259,2822,0;2263,2819,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of the Lighthouse",
+        "requirements": "",
+        "tiles": "2592,3593,0"
+      },
+      {
+        "isMembers": true,
+        "location": "West of the Legends' Guild",
+        "requirements": "",
+        "tiles": "2708,3368,0;2709,3380,0;2711,3369,0;2712,3381,0;2714,3383,0;2715,3367,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Mistrock",
+        "requirements": "",
+        "tiles": "1403,2884,0;1399,2876,0;1418,2862,0;1415,2853,0;1409,2850,0;1403,2852,0;1400,2859,0;1399,2876,0;1396,2857,0;1394,2873,0;1386,2879,0;1384,2878,0;1381,2872,0;1378,2872,0;1375,2874,0;1368,2866,0;1370,2859,0;1364,2864,0;1359,2866,0;1359,2860,0;1358,2858,0;1359,2866,0;1368,2855,0;1371,2851,0;1378,2849,0;1395,2869,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Auburnvale",
+        "requirements": "",
+        "tiles": "1402,3387,0;1404,3382,0;1391,3385,0;1405,3376,0;1401,3377,0;1393,3377,0;1388,3374,0;1396,3382,0;1384,3384,0;1383,3375,0;1376,3379,0;1368,3380,0;1366,3369,0;1363,3363,0;1422,3368,0;1414,3363,0;1406,3366,0;1406,3362,0;1451,3365,0;1453,3361,0;1446,3361,0;1447,3348,0;1444,3347,0;1436,3349,0;1430,3349,0;1429,3353,0;1433,3358,0;1437,3357,0;1456,3324,0;1462,3317,0;1458,3315,0;1461,3310,0;1452,3308,0;1454,3306,0;1453,3298,0;1440,3289,0;1415,3304,0;1403,3305,0;1400,3298,0;1390,3275,0;1392,3272,0;1389,3271,0;1356,3304,0;1347,3307,0;1348,3303,0;1344,3333,0;1345,3331,0;1353,3342,0;1365,3337,0;1364,3334,0;1371,3329,0;1376,3332,0;1378,3328,0;1381,3331,0;1386,3339,0;1389,3342,0;1393,3341,0;1395,3340,0;1403,3335,0;1410,3328,0;1415,3329,0;1364,3334,0;1365,3337,0;1369,3341,0;1372,3343,0;1375,3342,0;1367,3345,0;1365,3347,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Wyrmscraig",
+        "requirements": "",
+        "tiles": "2579,2194,0;2584,2202,0;2569,2202,0;2586,2196,0;2568,2191,0;2563,2195,0;2574,2189,0;2592,2186,0;2561,2182,0;2558,2192,0;2554,2187,0;2552,2190,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Maple tree#Varlamore"
   },
   {
     "locations": [
@@ -29163,6 +29931,168 @@
       }
     ],
     "requiredItem": "",
+    "source": "Rod Fishing spot (lure, bait)#Bait (Varlamore)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": false,
+        "location": "Lumbridge in the river Lum",
+        "requirements": "",
+        "tiles": "3238,3252,0;3239,3241,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Barbarian Village",
+        "requirements": "",
+        "tiles": "3104,3424,0;3110,3434,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of Baxtorian Falls",
+        "requirements": "",
+        "tiles": "2508,3421,0;2527,3412,0;2530,3412,0;2533,3410,0;2534,3403,0;2537,3406,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Iorwerth Camp",
+        "requirements": "",
+        "tiles": "2264,3258,0;2267,3253,0;2274,3248,0;2275,3240,0;2282,3248,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Iorwerth Camp (Instanced)",
+        "requirements": "",
+        "tiles": "3288,6010,0;3291,6005,0;3298,6000,0;3299,5992,0;3306,6000,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Entrana",
+        "requirements": "",
+        "tiles": "2840,3356,0;2842,3359,0;2845,3356,0;2849,3361,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-east of the Farming Guild",
+        "requirements": "",
+        "tiles": "1271,3707,0;1273,3707,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Fisher Realm",
+        "requirements": "",
+        "tiles": "2668,4710,0;2673,4708,0;2679,4702,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Hosidius",
+        "requirements": "",
+        "tiles": "1714,3607,0;1715,3612,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Iorwerth Camp",
+        "requirements": "",
+        "tiles": "2210,3237,0;2213,3232,0;2215,3248,0;2225,3243,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Iorwerth Camp (Instanced)",
+        "requirements": "",
+        "tiles": "3234,5989,0;3237,5984,0;3239,6000,0;3249,5995,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Ardougne",
+        "requirements": "",
+        "tiles": "2561,3374,0;2566,3370,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Seers' Village",
+        "requirements": "",
+        "tiles": "2714,3532,0;2714,3533,0;2716,3530,0;2718,3529,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Observatory",
+        "requirements": "",
+        "tiles": "2461,3150,0;2462,3145,0;2465,3156,0;2468,3157,0;2474,3153,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Port Piscarilius",
+        "requirements": "",
+        "tiles": "1720,3683,0;1721,3686,0;1724,3685,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shayzien",
+        "requirements": "",
+        "tiles": "1581,3563,0;1584,3566,0;1586,3566,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shilo Village",
+        "requirements": "",
+        "tiles": "2855,2974,0;2855,2977,0;2856,2974,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-western Tree Gnome Stronghold",
+        "requirements": "",
+        "tiles": "2382,3414,0;2383,3418,0;2385,3410,0;2385,3423,0;2389,3423,0;2390,3407,0;2391,3421,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Varlamore in the river Ortus",
+        "requirements": "",
+        "tiles": "1553,3188,0;1550,3186,0;1625,3237,0;1623,3233,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Water Ravine Dungeon",
+        "requirements": "",
+        "tiles": "3350,9567,0;3354,9566,0;3356,9566,0;3360,9567,0;3362,9588,0;3371,9576,0;3371,9578,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of Watson's house",
+        "requirements": "",
+        "tiles": "1644,3558,0;1650,3558,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Stalker Den",
+        "requirements": "",
+        "tiles": "1323,9782,0;1317,9785,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Custodia Pass",
+        "requirements": "",
+        "tiles": "1293,3382,0;1288,3382,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Tlati Rainforest",
+        "requirements": "",
+        "tiles": "1263,3131,0;1266,3132,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Nemus Retreat",
+        "requirements": "",
+        "tiles": "1394,3313,0;1394,3310,0;1397,3305,0"
+      },
+      {
+        "isMembers": true,
+        "location": "The Great Conch",
+        "requirements": "",
+        "tiles": "3191,2432,0;3191,2435,0;3195,2436,0;3198,2438,0;3203,2434,0;3206,2431,0;3211,2426,0;3213,2422,0"
+      }
+    ],
+    "requiredItem": "",
     "source": "Rod Fishing spot (lure, bait)#Fly fishing"
   },
   {
@@ -29325,7 +30255,331 @@
       }
     ],
     "requiredItem": "",
+    "source": "Rod Fishing spot (lure, bait)#Fly fishing (Varlamore)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": false,
+        "location": "Lumbridge in the river Lum",
+        "requirements": "",
+        "tiles": "3238,3252,0;3239,3241,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Barbarian Village",
+        "requirements": "",
+        "tiles": "3104,3424,0;3110,3434,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of Baxtorian Falls",
+        "requirements": "",
+        "tiles": "2508,3421,0;2527,3412,0;2530,3412,0;2533,3410,0;2534,3403,0;2537,3406,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Iorwerth Camp",
+        "requirements": "",
+        "tiles": "2264,3258,0;2267,3253,0;2274,3248,0;2275,3240,0;2282,3248,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Iorwerth Camp (Instanced)",
+        "requirements": "",
+        "tiles": "3288,6010,0;3291,6005,0;3298,6000,0;3299,5992,0;3306,6000,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Entrana",
+        "requirements": "",
+        "tiles": "2840,3356,0;2842,3359,0;2845,3356,0;2849,3361,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-east of the Farming Guild",
+        "requirements": "",
+        "tiles": "1271,3707,0;1273,3707,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Fisher Realm",
+        "requirements": "",
+        "tiles": "2668,4710,0;2673,4708,0;2679,4702,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Hosidius",
+        "requirements": "",
+        "tiles": "1714,3607,0;1715,3612,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Iorwerth Camp",
+        "requirements": "",
+        "tiles": "2210,3237,0;2213,3232,0;2215,3248,0;2225,3243,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Iorwerth Camp (Instanced)",
+        "requirements": "",
+        "tiles": "3234,5989,0;3237,5984,0;3239,6000,0;3249,5995,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Ardougne",
+        "requirements": "",
+        "tiles": "2561,3374,0;2566,3370,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Seers' Village",
+        "requirements": "",
+        "tiles": "2714,3532,0;2714,3533,0;2716,3530,0;2718,3529,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Observatory",
+        "requirements": "",
+        "tiles": "2461,3150,0;2462,3145,0;2465,3156,0;2468,3157,0;2474,3153,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Port Piscarilius",
+        "requirements": "",
+        "tiles": "1720,3683,0;1721,3686,0;1724,3685,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shayzien",
+        "requirements": "",
+        "tiles": "1581,3563,0;1584,3566,0;1586,3566,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shilo Village",
+        "requirements": "",
+        "tiles": "2855,2974,0;2855,2977,0;2856,2974,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-western Tree Gnome Stronghold",
+        "requirements": "",
+        "tiles": "2382,3414,0;2383,3418,0;2385,3410,0;2385,3423,0;2389,3423,0;2390,3407,0;2391,3421,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Varlamore in the river Ortus",
+        "requirements": "",
+        "tiles": "1553,3188,0;1550,3186,0;1625,3237,0;1623,3233,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Water Ravine Dungeon",
+        "requirements": "",
+        "tiles": "3350,9567,0;3354,9566,0;3356,9566,0;3360,9567,0;3362,9588,0;3371,9576,0;3371,9578,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of Watson's house",
+        "requirements": "",
+        "tiles": "1644,3558,0;1650,3558,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Stalker Den",
+        "requirements": "",
+        "tiles": "1323,9782,0;1317,9785,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Custodia Pass",
+        "requirements": "",
+        "tiles": "1293,3382,0;1288,3382,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Tlati Rainforest",
+        "requirements": "",
+        "tiles": "1263,3131,0;1266,3132,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Nemus Retreat",
+        "requirements": "",
+        "tiles": "1394,3313,0;1394,3310,0;1397,3305,0"
+      },
+      {
+        "isMembers": true,
+        "location": "The Great Conch",
+        "requirements": "",
+        "tiles": "3191,2432,0;3191,2435,0;3195,2436,0;3198,2438,0;3203,2434,0;3206,2431,0;3211,2426,0;3213,2422,0"
+      }
+    ],
+    "requiredItem": "",
     "source": "Rod Fishing spot (lure, bait)#Stripy feathers"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": false,
+        "location": "Lumbridge in the river Lum",
+        "requirements": "",
+        "tiles": "3238,3252,0;3239,3241,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Barbarian Village",
+        "requirements": "",
+        "tiles": "3104,3424,0;3110,3434,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of Baxtorian Falls",
+        "requirements": "",
+        "tiles": "2508,3421,0;2527,3412,0;2530,3412,0;2533,3410,0;2534,3403,0;2537,3406,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Iorwerth Camp",
+        "requirements": "",
+        "tiles": "2264,3258,0;2267,3253,0;2274,3248,0;2275,3240,0;2282,3248,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Iorwerth Camp (Instanced)",
+        "requirements": "",
+        "tiles": "3288,6010,0;3291,6005,0;3298,6000,0;3299,5992,0;3306,6000,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Entrana",
+        "requirements": "",
+        "tiles": "2840,3356,0;2842,3359,0;2845,3356,0;2849,3361,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-east of the Farming Guild",
+        "requirements": "",
+        "tiles": "1271,3707,0;1273,3707,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Fisher Realm",
+        "requirements": "",
+        "tiles": "2668,4710,0;2673,4708,0;2679,4702,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Hosidius",
+        "requirements": "",
+        "tiles": "1714,3607,0;1715,3612,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Iorwerth Camp",
+        "requirements": "",
+        "tiles": "2210,3237,0;2213,3232,0;2215,3248,0;2225,3243,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Iorwerth Camp (Instanced)",
+        "requirements": "",
+        "tiles": "3234,5989,0;3237,5984,0;3239,6000,0;3249,5995,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Ardougne",
+        "requirements": "",
+        "tiles": "2561,3374,0;2566,3370,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Seers' Village",
+        "requirements": "",
+        "tiles": "2714,3532,0;2714,3533,0;2716,3530,0;2718,3529,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Observatory",
+        "requirements": "",
+        "tiles": "2461,3150,0;2462,3145,0;2465,3156,0;2468,3157,0;2474,3153,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Port Piscarilius",
+        "requirements": "",
+        "tiles": "1720,3683,0;1721,3686,0;1724,3685,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shayzien",
+        "requirements": "",
+        "tiles": "1581,3563,0;1584,3566,0;1586,3566,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shilo Village",
+        "requirements": "",
+        "tiles": "2855,2974,0;2855,2977,0;2856,2974,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-western Tree Gnome Stronghold",
+        "requirements": "",
+        "tiles": "2382,3414,0;2383,3418,0;2385,3410,0;2385,3423,0;2389,3423,0;2390,3407,0;2391,3421,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Varlamore in the river Ortus",
+        "requirements": "",
+        "tiles": "1553,3188,0;1550,3186,0;1625,3237,0;1623,3233,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Water Ravine Dungeon",
+        "requirements": "",
+        "tiles": "3350,9567,0;3354,9566,0;3356,9566,0;3360,9567,0;3362,9588,0;3371,9576,0;3371,9578,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of Watson's house",
+        "requirements": "",
+        "tiles": "1644,3558,0;1650,3558,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Stalker Den",
+        "requirements": "",
+        "tiles": "1323,9782,0;1317,9785,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Custodia Pass",
+        "requirements": "",
+        "tiles": "1293,3382,0;1288,3382,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Tlati Rainforest",
+        "requirements": "",
+        "tiles": "1263,3131,0;1266,3132,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Nemus Retreat",
+        "requirements": "",
+        "tiles": "1394,3313,0;1394,3310,0;1397,3305,0"
+      },
+      {
+        "isMembers": true,
+        "location": "The Great Conch",
+        "requirements": "",
+        "tiles": "3191,2432,0;3191,2435,0;3195,2436,0;3198,2438,0;3203,2434,0;3206,2431,0;3211,2426,0;3213,2422,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Rod Fishing spot (lure, bait)#Stripy feathers (Varlamore)"
   },
   {
     "locations": [
@@ -32025,7 +33279,19 @@
       }
     ],
     "requiredItem": "",
-    "source": "Skeleton (The Graveyard, scenery)"
+    "source": "Skeleton (The Graveyard, scenery)#Gold ring"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "The Graveyard",
+        "requirements": "",
+        "tiles": "2750,3985,0;2813,3984,0;2810,4027,0;2764,3985,0;2768,3977,0;2771,4016,0;2763,3990,0;2819,3989,0;2790,3933,0;2766,4013,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Skeleton (The Graveyard, scenery)#Scratched note"
   },
   {
     "locations": [
@@ -34893,6 +36159,222 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "Chompy Marsh",
+        "requirements": "",
+        "tiles": "2335,3048,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Etceteria (no logs)",
+        "requirements": "quest:Royal Trouble\nnote:Teak trees can only be chopped in Etceteria with Queen Sigrid's approval upon completion of Royal Trouble, Miscellania approval rating less than 100%, and '''does not''' reward logs.",
+        "tiles": "2593,3893,0;2595,3893,0;2595,3895,0;2602,3896,0;2603,3897,0;2605,3896,0;2605,3898,0;2608,3899,0;2594,3890,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Ape Atoll",
+        "requirements": "",
+        "tiles": "2773,2698,0;2773,2700,0;2776,2698,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Kharazi Jungle",
+        "requirements": "started:Legends' Quest\nnote:Players must partially complete Legends' Quest and get directions to the jungle first.",
+        "tiles": "2835,2905,0;2837,2907,0;2837,2911,0;2896,2897,0;2899,2901,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Hardwood Grove",
+        "requirements": "note:Players must pay 100 trading sticks to Murcaily in order to enter. Free entry if the Elite Karamja Diary is completed.",
+        "tiles": "2822,3078,0;2823,3088,0;2825,3087,0;2826,3084,0;2827,3080,0;2827,3085,0;2827,3088,0;2828,3079,0;2828,3082,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Ruins of Uzer",
+        "requirements": "",
+        "tiles": "3510,3073,0;3509,3071,0;3512,3071,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Islands north of Mos Le'Harmless",
+        "requirements": "",
+        "tiles": "3810,3058,0;3833,3066,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Prifddinas",
+        "requirements": "",
+        "tiles": "3309,6124,0;3311,6121,0;3311,6123,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Isle of Souls",
+        "requirements": "",
+        "tiles": "2185,2988,0;2185,2990,0;2187,2992,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-east of Ruins of Ullek",
+        "requirements": "",
+        "tiles": "3436,2790,0;3440,2790,0;3442,2789,0;3443,2787,0;3440,2786,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Locus Oasis",
+        "requirements": "",
+        "tiles": "1693,2990,0;1695,2993,0;1695,2987,0;1696,2985,0;1697,2991,0;1698,2993,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Locus Oasis (hardwood patch)",
+        "requirements": "",
+        "tiles": "1686,2971,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Fossil Island (hardwood patch)",
+        "requirements": "",
+        "tiles": "3702,3837,0;3708,3833,0;3715,3835,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North Tlati Rainforest",
+        "requirements": "",
+        "tiles": "1327,3172,0;1325,3169,0;1328,3168,0;1361,3145,0;1363,3143,0;1367,3143,0;1365,3141,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South Tlati Rainforest",
+        "requirements": "",
+        "tiles": "1258,3010,0;1260,3009,0;1262,3010,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shimmering Atoll",
+        "requirements": "",
+        "tiles": "1544,2809,0;1542,2807,0;1541,2803,0;1543,2802,0;1542,2800,0"
+      },
+      {
+        "isMembers": true,
+        "location": "The Great Conch",
+        "requirements": "",
+        "tiles": "3122,2444,0;3125,2443,0;3125,2446,0;3128,2440,0;3132,2446,0;3131,2450,0;3137,2443,0;3138,2450,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Teak tree#Shimmering Atoll"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "Chompy Marsh",
+        "requirements": "",
+        "tiles": "2335,3048,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Etceteria (no logs)",
+        "requirements": "quest:Royal Trouble\nnote:Teak trees can only be chopped in Etceteria with Queen Sigrid's approval upon completion of Royal Trouble, Miscellania approval rating less than 100%, and '''does not''' reward logs.",
+        "tiles": "2593,3893,0;2595,3893,0;2595,3895,0;2602,3896,0;2603,3897,0;2605,3896,0;2605,3898,0;2608,3899,0;2594,3890,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Ape Atoll",
+        "requirements": "",
+        "tiles": "2773,2698,0;2773,2700,0;2776,2698,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Kharazi Jungle",
+        "requirements": "started:Legends' Quest\nnote:Players must partially complete Legends' Quest and get directions to the jungle first.",
+        "tiles": "2835,2905,0;2837,2907,0;2837,2911,0;2896,2897,0;2899,2901,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Hardwood Grove",
+        "requirements": "note:Players must pay 100 trading sticks to Murcaily in order to enter. Free entry if the Elite Karamja Diary is completed.",
+        "tiles": "2822,3078,0;2823,3088,0;2825,3087,0;2826,3084,0;2827,3080,0;2827,3085,0;2827,3088,0;2828,3079,0;2828,3082,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Ruins of Uzer",
+        "requirements": "",
+        "tiles": "3510,3073,0;3509,3071,0;3512,3071,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Islands north of Mos Le'Harmless",
+        "requirements": "",
+        "tiles": "3810,3058,0;3833,3066,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Prifddinas",
+        "requirements": "",
+        "tiles": "3309,6124,0;3311,6121,0;3311,6123,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Isle of Souls",
+        "requirements": "",
+        "tiles": "2185,2988,0;2185,2990,0;2187,2992,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-east of Ruins of Ullek",
+        "requirements": "",
+        "tiles": "3436,2790,0;3440,2790,0;3442,2789,0;3443,2787,0;3440,2786,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Locus Oasis",
+        "requirements": "",
+        "tiles": "1693,2990,0;1695,2993,0;1695,2987,0;1696,2985,0;1697,2991,0;1698,2993,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Locus Oasis (hardwood patch)",
+        "requirements": "",
+        "tiles": "1686,2971,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Fossil Island (hardwood patch)",
+        "requirements": "",
+        "tiles": "3702,3837,0;3708,3833,0;3715,3835,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North Tlati Rainforest",
+        "requirements": "",
+        "tiles": "1327,3172,0;1325,3169,0;1328,3168,0;1361,3145,0;1363,3143,0;1367,3143,0;1365,3141,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South Tlati Rainforest",
+        "requirements": "",
+        "tiles": "1258,3010,0;1260,3009,0;1262,3010,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Shimmering Atoll",
+        "requirements": "",
+        "tiles": "1544,2809,0;1542,2807,0;1541,2803,0;1543,2802,0;1542,2800,0"
+      },
+      {
+        "isMembers": true,
+        "location": "The Great Conch",
+        "requirements": "",
+        "tiles": "3122,2444,0;3125,2443,0;3125,2446,0;3128,2440,0;3132,2446,0;3131,2450,0;3137,2443,0;3138,2450,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Teak tree#Varlamore"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "Ralos' Rise",
         "requirements": "",
         "tiles": "1472,3088,0;1472,3096,0;1473,3086,0;1475,3101,0;1477,3099,0"
@@ -35079,6 +36561,30 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "The Scar",
+        "requirements": "",
+        "tiles": "2081,6372,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "The Leviathan#Awakened"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "The Scar",
+        "requirements": "",
+        "tiles": "2081,6372,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "The Leviathan#Normal"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "Karamja",
         "requirements": "",
         "tiles": "2524,4567,0;2540,4566,0"
@@ -35104,6 +36610,30 @@
     ],
     "requiredItem": "",
     "source": "The Whisperer"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "Lassar Undercity - Sunken Cathedral",
+        "requirements": "",
+        "tiles": "2656,6369,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "The Whisperer#Awakened"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "Lassar Undercity - Sunken Cathedral",
+        "requirements": "",
+        "tiles": "2656,6369,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "The Whisperer#Normal"
   },
   {
     "locations": [
@@ -36651,6 +38181,30 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "The Stranglewood - Ritual Site",
+        "requirements": "",
+        "tiles": "1128,3417,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Vardorvis#Awakened"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "The Stranglewood - Ritual Site",
+        "requirements": "",
+        "tiles": "1128,3417,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Vardorvis#Normal"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "Miscellania Castle courtyard",
         "requirements": "",
         "tiles": "2517,3862,0"
@@ -37918,6 +39472,252 @@
     ],
     "requiredItem": "",
     "source": "Willow tree"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
+        "location": "Around the Farming Guild",
+        "requirements": "",
+        "tiles": "1222,3679,0;1226,3697,0;1237,3695,0;1297,3735,0;1309,3726,0;1224,3695,0;1232,3684,0;1235,3683,0;1279,3700,0;1282,3696,0;1299,3694,0;1307,3697,0;1305,3727,0;1313,3724,0;1321,3726,0;1235,3686,0;1302,3694,0;1312,3698,0;1322,3743,0;1231,3682,0;1278,3698,0;1285,3694,0;1331,3735,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Woodcutting Guild",
+        "requirements": "",
+        "tiles": "1628,3500,0;1629,3494,0;1636,3495,0;1616,3428,0;1629,3497,0;1638,3498,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of the Woodcutting Guild",
+        "requirements": "",
+        "tiles": "1606,3413,0;1606,3426,0;1607,3417,0;1618,3431,0;1641,3444,0;1644,3452,0;1646,3447,0;1648,3474,0;1651,3475,0;1653,3479,0;1654,3477,0;1624,3437,0;1628,3441,0;1630,3442,0;1639,3442,0;1632,3495,0;1609,3428,0;1622,3429,0;1643,3454,0;1644,3445,0;1641,3501,0;1647,3470,0;1657,3477,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Hosidius Town square",
+        "requirements": "",
+        "tiles": "1736,3657,0;1747,3662,0;1748,3666,0;1732,3642,0;1735,3637,0;1739,3637,0;1736,3686,0;1738,3651,0;1738,3660,0;1739,3692,0;1740,3696,0;1741,3678,0;1743,3684,0;1796,3629,0;1745,3681,0;1799,3625,0;1740,3663,0;1744,3655,0;1744,3660,0;1797,3627,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of The Grand Tree (Monkey Madness II)",
+        "requirements": "",
+        "tiles": "2021,5591,0;2023,5586,0;2030,5580,0;2030,5584,0;2034,5584,0;2037,5583,0;2039,5584,0;2039,5586,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-west of The Grand Tree",
+        "requirements": "",
+        "tiles": "2375,3445,0;2382,3448,0;2384,3429,0;2384,3433,0;2390,3439,0;2391,3429,0;2392,3424,0;2396,3407,0;2396,3418,0;2408,3410,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Along the river between Castle Wars and Ardougne",
+        "requirements": "",
+        "tiles": "2443,3117,0;2448,3120,0;2451,3132,0;2453,3133,0;2454,3131,0;2459,3137,0;2465,3139,0;2467,3137,0;2476,3185,0;2477,3150,0;2479,3150,0;2479,3152,0;2479,3159,0;2481,3173,0;2481,3177,0;2482,3162,0;2482,3165,0;2483,3174,0;2483,3177,0;2483,3179,0;2484,3163,0;2485,3179,0;2485,3190,0;2487,3184,0;2482,3202,0;2484,3201,0;2485,3205,0;2487,3210,0;2488,3213,0;2489,3209,0;2491,3210,0;2491,3212,0;2495,3213,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-east of The Grand Tree",
+        "requirements": "",
+        "tiles": "2491,3405,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of The Grand Tree",
+        "requirements": "",
+        "tiles": "2469,3543,0;2471,3538,0;2478,3532,0;2478,3536,0;2482,3536,0;2485,3535,0;2487,3536,0;2487,3538,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of the Combat Training Camp",
+        "requirements": "",
+        "tiles": "2543,3387,0;2546,3385,0;2552,3377,0;2553,3374,0;2562,3370,0;2577,3365,0;2578,3358,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Otto's Grotto",
+        "requirements": "",
+        "tiles": "2507,3484,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Barbarian Outpost",
+        "requirements": "",
+        "tiles": "2509,3555,0;2512,3558,0;2513,3560,0;2516,3567,0;2516,3581,0;2517,3579,0;2518,3577,0;2519,3581,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South of Yanille",
+        "requirements": "",
+        "tiles": "2604,3054,0;2606,3059,0;2607,3057,0;2612,3064,0;2615,3067,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Ardougne",
+        "requirements": "",
+        "tiles": "2597,3313,0;2602,3319,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Island north-east of the Coal Trucks",
+        "requirements": "",
+        "tiles": "2565,3512,0;2567,3511,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Coal Trucks",
+        "requirements": "",
+        "tiles": "2572,3494,0;2574,3498,0;2577,3497,0;2577,3499,0;2579,3498,0;2579,3503,0;2584,3501,0;2586,3495,0;2586,3503,0;2588,3496,0;2589,3501,0;2592,3498,0;2603,3499,0;2605,3498,0;2605,3502,0;2608,3503,0;2608,3505,0;2610,3504,0;2610,3506,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Near Rantz",
+        "requirements": "",
+        "tiles": "2647,2952,0;2648,2954,0;2649,2997,0;2650,2954,0;2652,2960,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-east of Ardougne",
+        "requirements": "",
+        "tiles": "2635,3258,0;2636,3260,0;2637,3239,0;2638,3241,0;2638,3253,0;2642,3249,0;2643,3236,0;2659,3243,0;2665,3250,0;2670,3227,0;2672,3226,0;2674,3228,0;2675,3240,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Ardougne",
+        "requirements": "",
+        "tiles": "2624,3394,0;2625,3401,0;2626,3397,0;2627,3402,0;2627,3406,0;2628,3408,0;2629,3406,0;2630,3400,0;2631,3411,0;2632,3408,0;2632,3432,0"
+      },
+      {
+        "isMembers": true,
+        "location": "East of Ardougne and the Legends' Guild",
+        "requirements": "",
+        "tiles": "2697,3293,0;2698,3291,0;2699,3294,0;2703,3299,0;2707,3302,0;2709,3300,0;2713,3302,0;2714,3325,0;2716,3321,0;2716,3323,0;2717,3314,0;2717,3318,0;2718,3322,0;2718,3324,0;2720,3323,0;2722,3326,0;2742,3345,0;2743,3351,0;2743,3374,0;2743,3377,0;2745,3376,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of Seers' Village",
+        "requirements": "",
+        "tiles": "2704,3506,0;2708,3513,0;2709,3510,0;2711,3511,0;2712,3508,0;2719,3505,0;2691,3529,0;2693,3532,0;2696,3531,0;2697,3533,0;2700,3533,0"
+      },
+      {
+        "isMembers": true,
+        "location": "West of Catherby",
+        "requirements": "",
+        "tiles": "2771,3427,0;2781,3427,0;2783,3426,0;2786,3429,0;2768,3426,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Entrana",
+        "requirements": "",
+        "tiles": "2831,3387,0;2832,3384,0;2834,3386,0;2835,3355,0;2836,3387,0;2837,3364,0;2838,3387,0;2839,3363,0;2842,3362,0;2845,3363,0;2849,3363,0;2858,3388,0;2861,3387,0;2862,3385,0;2864,3386,0;2866,3384,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Outside of the Crafting Guild",
+        "requirements": "",
+        "tiles": "2911,3304,0;2912,3302,0;2913,3304,0;2914,3299,0;2915,3297,0;2916,3299,0;2920,3295,0;2921,3297,0"
+      },
+      {
+        "isMembers": true,
+        "location": "West of Falador",
+        "requirements": "",
+        "tiles": "2883,3349,0;2884,3351,0;2885,3347,0;2888,3369,0;2889,3367,0;2890,3361,0;2890,3365,0;2890,3371,0;2891,3354,0;2893,3368,0;2893,3373,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Southern Taverley",
+        "requirements": "",
+        "tiles": "2898,3403,0;2901,3404,0;2902,3397,0;2903,3393,0;2903,3401,0;2904,3406,0;2909,3411,0;2918,3403,0;2918,3405,0;2919,3407,0;2919,3419,0;2920,3401,0;2921,3405,0;2922,3399,0;2922,3408,0;2923,3401,0;2924,3414,0;2925,3399,0;2925,3412,0;2929,3405,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Rimmington",
+        "requirements": "",
+        "tiles": "2961,3194,0;2966,3199,0;2968,3193,0;2970,3193,0;2973,3195,0;2961,3197,0;2990,3184,0;2990,3189,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Southern Port Sarim",
+        "requirements": "",
+        "tiles": "2987,3186,0;2987,3188,0;2996,3169,0;2999,3164,0;3001,3168,0;3008,3160,0;3008,3172,0;3013,3171,0;3016,3167,0;3020,3174,0;3022,3166,0;3027,3168,0;3027,3176,0;3028,3173,0;3057,3251,0;3057,3254,0;3061,3254,0;3062,3252,0;2963,3194,0;2968,3191,0;2998,3167,0;3005,3163,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Edgeville",
+        "requirements": "",
+        "tiles": "3111,3487,0;3116,3497,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Lumbridge West farm",
+        "requirements": "",
+        "tiles": "3165,3265,0;3177,3274,0;3178,3270,0;3163,3270,0;3167,3272,0;3162,3267,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Island next to the Champions' Guild",
+        "requirements": "",
+        "tiles": "3168,3350,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Lumbridge",
+        "requirements": "",
+        "tiles": "3233,3244,0;3235,3237,0"
+      },
+      {
+        "isMembers": false,
+        "location": "East of the Champions' Guild",
+        "requirements": "",
+        "tiles": "3203,3357,0;3212,3356,0;3255,3353,0;3258,3351,0"
+      },
+      {
+        "isMembers": true,
+        "location": "The Digsite",
+        "requirements": "",
+        "tiles": "3381,3382,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Draynor Village",
+        "requirements": "",
+        "tiles": "3085,3235,0;3088,3234,0;3087,3231,0;3088,3227,0;3083,3237,0"
+      },
+      {
+        "isMembers": false,
+        "location": "Lumbridge East farm",
+        "requirements": "",
+        "tiles": "3221,3301,0;3220,3308,0;3220,3305,0"
+      },
+      {
+        "isMembers": true,
+        "location": "South-east of Hosidius Town square",
+        "requirements": "",
+        "tiles": "1798,3525,0;1800,3531,0;1810,3530,0;1814,3525,0;1798,3528,0;1802,3523,0;1803,3533,0;1806,3523,0;1810,3525,0;1814,3528,0;1818,3525,0;1818,3528,0"
+      },
+      {
+        "isMembers": true,
+        "location": "North of the Fortis Aqueduct",
+        "requirements": "",
+        "tiles": "1537,3183,0;1544,3184,0;1581,3175,0;1584,3177,0;1587,3180,0;1592,3183,0;1594,3185,0;1597,3187,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Aldarin",
+        "requirements": "",
+        "tiles": "1315,2964,0;1317,2958,0;1318,2967,0;1425,2998,0;1427,2994,0;1426,2991,0;1428,2988,0;1432,2988,0"
+      },
+      {
+        "isMembers": true,
+        "location": "Nemus Retreat",
+        "requirements": "",
+        "tiles": "1393,3306,0;1391,3304,0;1391,3302,0;1377,3315,0;1379,3317,0;1398,3323,0;1400,3324,0;1402,3326,0;1404,3322,0;1401,3318,0;1399,3291,0;1400,3287,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Willow tree#Varlamore"
   },
   {
     "locations": [
