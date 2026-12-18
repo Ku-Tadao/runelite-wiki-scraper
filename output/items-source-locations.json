@@ -22935,7 +22935,7 @@
     "locations": [
       {
         "isMembers": true,
-        "location": "Magic axe hut (32 Thieving and lockpick required)",
+        "location": "Magic axe hut (23 Thieving and lockpick required)",
         "requirements": "",
         "tiles": "3187,3959,0;3188,3961,0;3189,3960,0;3190,3959,0;3191,3959,0;3191,3961,0;3192,3960,0;3193,3958,0;3194,3960,0"
       },
@@ -33273,7 +33273,7 @@
     "locations": [
       {
         "isMembers": true,
-        "location": "The Graveyard",
+        "location": "",
         "requirements": "",
         "tiles": "2750,3985,0;2813,3984,0;2810,4027,0;2764,3985,0;2768,3977,0;2771,4016,0;2763,3990,0;2819,3989,0;2790,3933,0;2766,4013,0"
       }
@@ -33285,7 +33285,7 @@
     "locations": [
       {
         "isMembers": true,
-        "location": "The Graveyard",
+        "location": "",
         "requirements": "",
         "tiles": "2750,3985,0;2813,3984,0;2810,4027,0;2764,3985,0;2768,3977,0;2771,4016,0;2763,3990,0;2819,3989,0;2790,3933,0;2766,4013,0"
       }

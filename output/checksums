@@ -1,8 +1,8 @@
 {
-  "items-drop-sources.min.json": "5f9f1cd97ccc7be28be4b8ad6de000cdcc1dc3e1882bd760885f078ae12f83ef",
-  "items-info.min.json": "2af4d80f3af43b7ee148d800d5b738dfdde6940586988b4e428744256a287e52",
-  "items-production.min.json": "bd232df071a7101236a976abb536b28e9064209e609a1457fe6e51abe255b97a",
-  "items-shopitems.min.json": "b6d51bb4316cdcd57118e42fb733770a564cf1f7db22693e5b3e25c69c58380a",
-  "items-source-locations.min.json": "45aa2350deb7a74d8a6d26328243e9afd47c5cda40a7f1331dba1ce8335566a9",
-  "items-spawns.min.json": "d39a1c6d37a40c79e04e4ad99bc0fd017c31c718e731e05cddeb5f547ade07d4"
+  "items-drop-sources.min.json": "06687a7e6db7b43545adf7fd63a3454eae2b527e9560e734599a9c919d3c3976",
+  "items-info.min.json": "3948a9c5c6f6c0f560ad6c259342c4cdf10178ff10d0b6f93aa96179c320cf53",
+  "items-production.min.json": "07e03da7612b46a8ec46173481a4eb0d62e444a54c47b17ab0c0819c14263552",
+  "items-shopitems.min.json": "d8ddedbf47feaca8d1080750379f94ab385d2109e2c1da9397b249e2e2cde6e4",
+  "items-source-locations.min.json": "69283b0744a8e73534debca382afd0bc37ca845afb753924bd23bc5797ffec91",
+  "items-spawns.min.json": "a1b298ed912db2b942330d30dc1a1f121557fdc4081a5a7771a43205a6f92a4d"
 }
