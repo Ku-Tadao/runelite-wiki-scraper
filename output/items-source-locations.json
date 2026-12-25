@@ -2373,6 +2373,18 @@
     "locations": [
       {
         "isMembers": true,
+        "location": "The Graveyard",
+        "requirements": "",
+        "tiles": "2804,4016,0;2796,3993,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Barrel (The Graveyard)"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": true,
         "location": "Twilight Temple Basement",
         "requirements": "",
         "tiles": "1686,9702,0;1694,9702,0;1693,9698,0;1696,9699,0;1697,9698,0;1687,9702,0;1690,9700,0;1688,9698,0;1693,9701,0;1696,9698,0"
@@ -2753,7 +2765,7 @@
         "isMembers": false,
         "location": "N/A",
         "requirements": "",
-        "tiles": "1926,5044,0"
+        "tiles": "1926,5044,0;3102,3425,0;2649,3229,0;2915,3235,0;2598,3485,0;2660,3539,0"
       }
     ],
     "requiredItem": "",
@@ -5608,6 +5620,18 @@
     ],
     "requiredItem": "",
     "source": "Cerberus"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": false,
+        "location": "N/A",
+        "requirements": "",
+        "tiles": "2856,3492,0;3218,9618,0;3104,3163,2"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Certer"
   },
   {
     "locations": [
@@ -31462,6 +31486,18 @@
     ],
     "requiredItem": "",
     "source": "Sandstone rocks"
+  },
+  {
+    "locations": [
+      {
+        "isMembers": false,
+        "location": "Random",
+        "requirements": "",
+        "tiles": "3265,3422,0;2958,3436,0;3015,3498,0;2591,3378,0;3289,3261,0;3006,3318,0;2630,3237,0;3192,3233,0"
+      }
+    ],
+    "requiredItem": "",
+    "source": "Sandwich lady"
   },
   {
     "locations": [
